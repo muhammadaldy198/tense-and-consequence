@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tense &amp; Consequence — 18 sentences, 3 chapters, 1 lighthouse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark" aria-hidden="true"></span>TENSE <span class="amp">&amp;</span> CONSEQUENCE</div>
+  <nav id="chapterMap" class="chapter-map" aria-label="Progress through 18 sentences"></nav>
+  <div class="stats" aria-label="Score and lantern oil">
+    <span class="stat">Score <strong id="scoreVal">0</strong></span>
+    <span class="stat oil-stat">Oil <strong id="oilVal" aria-label="3 lantern oil"></strong></span>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stage" aria-label="The lighthouse harbour">
+    <div id="scene" class="scene"></div>
+    <div class="timeline" aria-label="Timeline ribbon">
+      <div class="timeline-title">TIMELINE<br><span>where your verbs live</span></div>
+      <div class="timeline-track" id="timelineTrack">
+        <div class="tseg" data-time="past"><span>Past</span><div class="tmarks"></div></div>
+        <div class="tseg" data-time="now"><span>Now</span><div class="tmarks"></div></div>
+        <div class="tseg" data-time="soon"><span>Soon</span><div class="tmarks"></div></div>
+        <div class="tseg" data-time="never"><span>Never</span><div class="tmarks"></div></div>
+      </div>
+    </div>
+    <p id="consequence" class="consequence" aria-live="polite">The harbour is holding its breath. One sentence at a time.</p>
+  </section>
+
+  <section id="panel" class="panel" aria-label="Game panel"></section>
+</main>
+
+<script src="levels.js"></script>
+<script src="scene.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
